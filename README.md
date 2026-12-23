@@ -1,35 +1,46 @@
-I am a physicist working at the intersection of first-principles computational modelling, numerical mathematics, and scientific software engineering. My doctoral research combined density functional theory (DFT), molecular dynamics (MD), systematic convergence analysis, and uncertainty quantification to establish reliable computational results with explicit error estimates.
+# Brian Maina
+### Computational Physicist | Scientific Computing | Numerical Modelling
 
-I lecture in Physics at Kenyatta University, teaching quantum mechanics, statistical physics, and computational physics. My teaching and software development focus on reproducible, testable scientific computing. I design Docker-based practical environments with pytest-driven assessments that validate physical observables rather than hard-coded answers.
+I am a physicist working at the intersection of **first-principles computational modelling, numerical mathematics, and scientific software engineering**. My doctoral research integrated density functional theory (DFT), molecular dynamics (MD), systematic convergence analysis, and uncertainty quantification to establish reliable computational results with explicit error estimates.
 
-Research & Technical Interests
+I lecture in Physics at **Kenyatta University**, teaching quantum mechanics, statistical physics, and computational physics. I develop reproducible, Docker-based practical environments with pytest-driven assessments that validate physical observables rather than hard-coded answers.
 
-Computational Physics: Density functional theory (DFT), DFT+U, molecular dynamics, force-field calibration, and phonon calculations.
+---
 
-Numerical Mathematics & Statistics: Numerical methods, finite-difference schemes, convergence analysis, uncertainty propagation, bootstrap methods, and nonlinear fitting.
+## 🔬 Research & Technical Interests
 
-Electromagnetism & Applied Physics: Electromagnetic field modelling, wave propagation, optics, signal processing, and frequency-response analysis.
+- **Computational Physics:** DFT, DFT+U, molecular dynamics, force-field calibration, phonon calculations.
+- **Numerical Mathematics & Statistics:** Numerical methods, finite differences, convergence analysis, uncertainty propagation, bootstrap methods, nonlinear fitting.
+- **Electromagnetism & Applied Physics:** Electromagnetic field modelling, wave propagation, optics, signal processing, frequency-response analysis.
+- **Thermal & Mechanical Modelling:** Heat conduction, thermal properties, measurement uncertainty.
+- **Scientific Computing:** Python, automated testing, containerisation, continuous integration, reproducible HPC workflows.
 
-Thermal & Mechanical Modelling: Heat conduction, thermal properties, and measurement uncertainty.
+## 🛠️ Tools & Technologies
 
-Scientific Computing: Python, automated testing, containerisation, continuous integration, and reproducible high-performance computing workflows.
+**Programming Languages**
 
-Tools & Technologies
+Python · C/C++ · Fortran · Julia
 
-Programming: Python, C/C++, Fortran, Julia
+**Scientific Computing**
 
-Scientific Computing: NumPy, SciPy, Pandas, Matplotlib, Quantum ESPRESSO, LAMMPS, Phonopy, ASE, pymatgen
+NumPy · SciPy · Pandas · Matplotlib · Quantum ESPRESSO · LAMMPS · Phonopy · ASE · pymatgen
 
-Testing & Reproducibility: pytest, Docker, Git, GitHub Actions
+**Software Engineering & Infrastructure**
 
-Computational Infrastructure: Linux, SLURM, HPC workflows
+pytest · Docker · Git · GitHub Actions · Linux · SLURM · HPC
 
-Technical Documentation: LaTeX
+**Technical Documentation**
 
-Research Philosophy
+LaTeX
 
-I believe computational science should be physically meaningful, numerically reliable, independently reproducible, and transparently validated. My work focuses not only on obtaining numerical results, but also on understanding their accuracy, limitations, and physical significance.
+---
 
-Current Focus
+## 🎯 Research Philosophy
 
-Developing reliable computational physics workflows, improving scientific software testing, and integrating numerical rigour into physics education and research.
+I believe computational science should be **physically meaningful, numerically reliable, independently reproducible, and transparently validated**.
+
+My work focuses not only on obtaining numerical results, but also on understanding their accuracy, limitations, and physical significance.
+
+## 🚀 Current Focus
+
+Developing reliable computational physics workflows, advancing scientific software testing, and integrating numerical rigour into physics education and research.
