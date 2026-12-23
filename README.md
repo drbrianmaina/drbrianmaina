@@ -1,4 +1,4 @@
-# Brian Maina
+# Dr. Brian Maina
 ### Computational Physicist | Scientific Computing | Numerical Modelling
 
 I am a physicist working at the intersection of **first-principles computational modelling, numerical mathematics, and scientific software engineering**. My doctoral research integrated density functional theory (DFT), molecular dynamics (MD), systematic convergence analysis, and uncertainty quantification to establish reliable computational results with explicit error estimates.
